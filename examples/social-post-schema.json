@@ -1,0 +1,19 @@
+{
+  "post_id": "tweet_id",
+  "user_id": "user_id",
+  "event": "event_name",
+  "text": "text",
+  "timestamp": "created_at",
+  "latitude": "latitude",
+  "longitude": "longitude",
+  "place": "place_name",
+  "profile_location": "profile_location",
+  "reply_parent": "in_reply_to_id",
+  "retweet_parent": "retweeted_id",
+  "quote_parent": "quoted_id",
+  "stance_label": "stance",
+  "emotion_label": "emotion",
+  "sentiment_label": "sentiment",
+  "veracity_label": "veracity",
+  "rumour_label": "is_rumour"
+}

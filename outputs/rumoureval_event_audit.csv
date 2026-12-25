@@ -1,0 +1,9 @@
+event,posts,source_posts,reply_posts,posts_with_text,posts_with_timestamp,posts_with_reply_parent,posts_with_exact_coordinate,posts_with_place,posts_with_profile_location_text,stance_labelled_posts,veracity_labelled_source_posts,threads,stance_support,stance_deny,stance_query,stance_comment,veracity_true,veracity_false,veracity_unverified
+charliehebdo,1071,74,997,1071,1071,997,34,56,764,1071,74,74,239,58,53,721,39,12,23
+ebola-essien,34,2,32,34,34,32,0,2,30,34,2,2,6,6,1,21,0,2,0
+ferguson,1084,46,1038,1084,1084,1038,56,65,759,1084,46,46,176,91,99,718,2,0,44
+germanwings-crash,281,25,256,281,281,256,11,18,227,281,25,25,69,11,28,173,10,12,3
+ottawashooting,777,58,719,777,777,719,15,24,585,777,58,58,161,76,63,477,35,10,13
+prince-toronto,103,12,91,103,103,91,3,3,77,103,12,12,21,7,11,64,0,12,0
+putinmissing,62,9,53,62,62,53,0,3,43,62,9,9,18,6,5,33,0,1,8
+sydneysiege,1107,71,1036,1107,1107,1036,36,50,841,1107,71,71,220,89,98,700,51,13,7

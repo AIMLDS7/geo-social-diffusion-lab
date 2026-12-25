@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geo-social-diffusion-lab"
+version = "0.4.0"
+description = "A reproducible geo-social diffusion benchmark with source-linked stance and location observability audits."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Darshitkumar Gohel"}]
+dependencies = [
+  "matplotlib>=3.7",
+  "numpy>=1.24",
+  "pandas>=2.0",
+]
+
+[project.scripts]
+geo-social-lab = "geo_social_lab.run:main"
+geo-social-audit = "geo_social_lab.dataset_audit:main"
+geo-social-rumoureval-audit = "geo_social_lab.rumoureval_audit:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

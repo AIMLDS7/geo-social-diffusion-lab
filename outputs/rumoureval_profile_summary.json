@@ -1,0 +1,65 @@
+{
+  "pheme_posts_with_text": 104582,
+  "stance_geo_denominator": 4519,
+  "stance_labels": {
+    "comment": 2907,
+    "deny": 344,
+    "query": 358,
+    "support": 910
+  },
+  "stance_split_counts": {
+    "development": {
+      "comment": 173,
+      "deny": 11,
+      "query": 28,
+      "support": 69
+    },
+    "train": {
+      "comment": 2734,
+      "deny": 333,
+      "query": 330,
+      "support": 841
+    }
+  },
+  "totals": {
+    "events": 8,
+    "pheme_overlap_posts": 4519,
+    "pheme_posts": 104582,
+    "pheme_stance_overlap_exact_coordinates": 155,
+    "pheme_stance_overlap_places": 221,
+    "pheme_stance_overlap_profile_location_text": 3326,
+    "posts": 4519,
+    "posts_with_exact_coordinate": 155,
+    "posts_with_place": 221,
+    "posts_with_profile_location_text": 3326,
+    "posts_with_reply_parent": 4222,
+    "posts_with_text": 4519,
+    "posts_with_timestamp": 4519,
+    "reply_posts": 4222,
+    "source_posts": 297,
+    "stance_annotation_ids": 4519,
+    "stance_annotations_missing_post_json": 0,
+    "stance_labelled_posts_in_archive": 4519,
+    "stance_labelled_posts_overlapping_pheme": 4519,
+    "threads": 297,
+    "veracity_annotation_ids": 297,
+    "veracity_labelled_sources_in_archive": 297
+  },
+  "veracity_labels": {
+    "false": 62,
+    "true": 137,
+    "unverified": 98
+  },
+  "veracity_split_counts": {
+    "development": {
+      "false": 12,
+      "true": 10,
+      "unverified": 3
+    },
+    "train": {
+      "false": 50,
+      "true": 127,
+      "unverified": 95
+    }
+  }
+}
